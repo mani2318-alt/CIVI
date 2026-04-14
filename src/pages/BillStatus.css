@@ -1,0 +1,123 @@
+.bill-tracking-card {
+    padding: 1.25rem;
+    margin-bottom: 1.25rem;
+}
+
+.bill-description {
+    line-height: 1.5;
+}
+
+.border-t {
+    border-top: 1px solid var(--border-color);
+}
+
+.tab-container {
+    display: flex;
+    gap: 0.5rem;
+    background: var(--bg-card);
+    padding: 0.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.tab {
+    flex: 1;
+    padding: 0.75rem 1rem;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--text-muted);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.tab:hover {
+    color: var(--text-main);
+    background: rgba(0, 0, 0, 0.02);
+}
+
+.tab.active {
+    background: var(--primary);
+    color: white;
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+}
+
+.badge-danger {
+    background: rgba(239, 68, 68, 0.1);
+    color: var(--danger);
+}
+
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    position: relative;
+    padding-left: 0.25rem;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    top: 10px;
+    bottom: 20px;
+    left: 13px;
+    /* center of icon */
+    width: 2px;
+    background: var(--border-color);
+    z-index: 1;
+}
+
+.timeline-step {
+    display: flex;
+    gap: 1rem;
+    position: relative;
+    z-index: 2;
+    padding-bottom: 1rem;
+}
+
+.timeline-step:last-child {
+    padding-bottom: 0;
+}
+
+.timeline-icon {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--bg-card);
+    border: 2px solid var(--border-color);
+    margin-top: 1px;
+    box-shadow: 0 0 0 4px var(--bg-card);
+    /* mask line */
+}
+
+.timeline-step.completed .timeline-icon {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: white;
+}
+
+.timeline-step.active .timeline-icon {
+    border-color: var(--primary);
+}
+
+.active-dot {
+    width: 8px;
+    height: 8px;
+    background: var(--primary);
+    border-radius: 50%;
+}
+
+.step-title {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+.timeline-step.pending .step-title {
+    color: var(--text-muted);
+}
+
+.timeline-step.pending .timeline-icon {
+    background: var(--bg-color);
+}

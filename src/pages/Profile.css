@@ -1,0 +1,124 @@
+.profile-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    box-shadow: 0 8px 16px rgba(79, 70, 229, 0.2);
+}
+
+.verified-badge {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 24px;
+    height: 24px;
+    background: var(--success);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--bg-color);
+}
+
+.settings-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.settings-item {
+    padding: 1rem;
+    margin-bottom: 0.5rem;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.settings-item:hover {
+    background: var(--border-color);
+}
+
+.settings-item:active {
+    transform: scale(0.98);
+}
+
+.text-danger {
+    color: var(--danger);
+}
+
+.border-danger {
+    border-color: var(--danger);
+}
+
+.px-2 {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+}
+
+/* Toggle switch css */
+.theme-toggle {
+    width: 44px;
+    height: 24px;
+    border-radius: var(--radius-full);
+    background: var(--border-color);
+    position: relative;
+    transition: background 0.3s;
+}
+
+.theme-toggle.dark {
+    background: var(--primary);
+}
+
+.toggle-knob {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: white;
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.theme-toggle.dark .toggle-knob {
+    transform: translateX(20px);
+}
+
+/* Voting History UI */
+.history-card {
+    padding: 1rem;
+    background: var(--bg-card);
+    transition: transform 0.2s;
+}
+
+.history-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.vote-badge {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.35rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.vote-support {
+    background: rgba(16, 185, 129, 0.1);
+    color: var(--success);
+}
+
+.vote-oppose {
+    background: rgba(239, 68, 68, 0.1);
+    color: var(--danger);
+}
+
+.vote-neutral {
+    background: rgba(245, 158, 11, 0.1);
+    color: var(--warning);
+}

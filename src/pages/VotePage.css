@@ -1,0 +1,110 @@
+.rep-card {
+    padding: 1.5rem;
+}
+
+.rep-avatar {
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 700;
+    font-size: 1.2rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.rep-name {
+    font-size: 1.1rem;
+    color: var(--text-main);
+    margin-bottom: 0.1rem;
+}
+
+.transparency-score {
+    background: rgba(79, 70, 229, 0.05);
+    padding: 0.5rem 0.75rem;
+    border-radius: var(--radius-md);
+    min-width: 70px;
+}
+
+.score-value {
+    font-size: 1.25rem;
+}
+
+.border-b {
+    border-bottom: 1px solid var(--border-color);
+}
+
+.pb-3 {
+    padding-bottom: 0.75rem;
+}
+
+.flex {
+    display: flex;
+}
+
+.flex-column {
+    flex-direction: column;
+}
+
+.align-items-center {
+    align-items: center;
+}
+
+.gap-3 {
+    gap: 0.75rem;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.stat-box {
+    background: var(--bg-color);
+    padding: 0.75rem;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.voting-record {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.vote-item {
+    background: var(--bg-color);
+    padding: 0.75rem 1rem;
+    border-radius: var(--radius-md);
+    align-items: center;
+}
+
+.vote-info {
+    flex: 1;
+}
+
+.vote-badge {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.25rem 0.5rem;
+    border-radius: var(--radius-full);
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.vote-badge.match {
+    background: rgba(16, 185, 129, 0.1);
+    color: var(--success);
+}
+
+.vote-badge.mismatch {
+    background: rgba(239, 68, 68, 0.1);
+    color: var(--danger);
+}
